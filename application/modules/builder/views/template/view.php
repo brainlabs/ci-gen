@@ -16,14 +16,14 @@
     </div>
 </div> -->
 
-<section class="panel panel-default">
-    <header class="panel-heading">
+<section class="card">
+    <header class="card-header">
         <div class="row">
             <div class="col-md-8 col-xs-3">                
                 {php_open}
                       echo anchor(
                                site_url('{table}/add'),
-                                '<i class="glyphicon glyphicon-plus"></i> Tambah',
+                                '<i class="fa fa-plus"></i> Tambah',
                                 'class="btn btn-success btn-sm" data-tooltip="tooltip" data-placement="top" title="Tambah Data"'
                               );
                 {php_close}
@@ -31,10 +31,10 @@
             <div class="col-md-4 col-xs-9">
                                            
                  {php_open} echo form_open(site_url('{table}/search'), 'role="search" class="form"') ;?>       
-                           <div class="input-group pull-right">                      
+                           <div class="input-group float-right">
                                  <input type="text" class="form-control input-sm" placeholder="Cari data" name="q" autocomplete="off"> 
                                  <span class="input-group-btn">
-                                      <button class="btn btn-primary btn-sm" type="submit"><i class="glyphicon glyphicon-search"></i> Cari</button>
+                                      <button class="btn btn-primary btn-sm" type="submit"><i class="fa fa-search"></i> Cari</button>
                                  </span>
                            </div>
                            
@@ -45,7 +45,7 @@
     </header>
     
     
-    <div class="panel-body">
+    <div class="card-body">
          {php_open} if (${table}s) : {php_close}
           <table class="table table-hover table-condensed">
               
@@ -73,7 +73,7 @@
                     {php_open}
                                   echo anchor(
                                           site_url('{table}/show/' . ${table}['{primary_key}']),
-                                            '<i class="glyphicon glyphicon-eye-open"></i>',
+                                            '<i class="fa fa-eye"></i>',
                                             'class="btn btn-sm btn-info" data-tooltip="tooltip" data-placement="top" title="Detail"'
                                           );
                    {php_close}
@@ -81,7 +81,7 @@
                     {php_open}
                                   echo anchor(
                                           site_url('{table}/edit/' . ${table}['{primary_key}']),
-                                            '<i class="glyphicon glyphicon-edit"></i>',
+                                            '<i class="fa fa-edit"></i>',
                                             'class="btn btn-sm btn-success" data-tooltip="tooltip" data-placement="top" title="Edit"'
                                           );
                    {php_close}
@@ -89,7 +89,7 @@
                    {php_open}
                                   echo anchor(
                                           site_url('{table}/destroy/' . ${table}['{primary_key}']),
-                                            '<i class="glyphicon glyphicon-trash"></i>',
+                                            '<i class="fa fa-trash"></i>',
                                             'onclick="return confirm(\'Apakah anda yakin ingin menghapus?\');" class="btn btn-sm btn-danger" data-tooltip="tooltip" data-placement="top" title="Hapus"'
                                           );
                    {php_close}   
@@ -105,11 +105,11 @@
     </div>
     
     
-    <div class="panel-footer">
+    <div class="card-footer">
         <div class="row">
            <div class="col-md-3">
                {table_name}
-               <span class="label label-info">
+               <span class="badge badge-info">
                     {php_open} echo $total; {php_close}
                </span>
            </div>  

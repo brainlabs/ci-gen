@@ -56,7 +56,7 @@ if($_POST) {
 	<body>
 	<div class="container">
 		<div class="row">
-			<div class="col col-md-8 col-md-offset-2">
+			<div class="col col-md-8 offset-md-2">
 					<div class="page-header"><h1>Install</h1></div>
 					<?php if(is_writable($db_config_path)){?>
 
